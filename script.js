@@ -1,7 +1,7 @@
 const prodotti = [
-  { id: 1, nome: "Felpa Nera", prezzo: 29.99, descrizione: "Cotone pesante, taglia M/L" },
-  { id: 2, nome: "T-Shirt Bianca", prezzo: 14.99, descrizione: "100% cotone" },
-  { id: 3, nome: "Cappellino Logo", prezzo: 12.50, descrizione: "Regolabile, taglia unica" }
+  { id: 1, nome: "giacca nike", prezzo: 59.99, descrizione: "Cotone pesante, taglia M/L" },
+  { id: 2, nome: "T-Shirt nera", prezzo: 14.99, descrizione: "100% cotone" },
+  { id: 3, nome: "Cappellino nike", prezzo: 12.50, descrizione: "Regolabile, taglia unica" }
 ];
 
 let carrello = JSON.parse(localStorage.getItem("carrello")) || [];
